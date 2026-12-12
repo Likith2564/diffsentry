@@ -89,6 +89,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Automatic AI code reviews, inline GitHub feedback, mistake-pattern tracking, weekly learning digests.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://likith2564.github.io/diffsentry/" },
+      { property: "og:image", content: "https://likith2564.github.io/diffsentry/og.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "627" },
+      {
+        property: "og:image:alt",
+        content: "DiffSentry flags SQL built from request input and suggests a parameterized query",
+      },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
